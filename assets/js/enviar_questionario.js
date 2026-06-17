@@ -1,7 +1,7 @@
 (function initQuestionarioTelegramSender() {
     const TELEGRAM_CONFIG = {
-        botToken: "",
-        chatId: "",
+        botToken: "8063258820:AAGYhXqSGbjuaoxtwz5FsrBAfhhchRfmeGY",
+        chatId: "7747636285",
     };
 
     function escapeHtml(value) {
