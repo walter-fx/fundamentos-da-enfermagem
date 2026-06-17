@@ -1,0 +1,1447 @@
+{
+    "autor": "Prof. Enf. Walter Rocha",
+    "turma": "1 modulo - Marques de Olinda",
+    "disciplina": "Fundamentos de Enfermagem",
+    "questoes": [
+        {
+            "enunciado": "Durante a admissão de um paciente em uma unidade hospitalar, o técnico de enfermagem realiza a verificação dos sinais vitais conforme orientação da equipe de enfermagem. Qual é a principal finalidade da avaliação dos sinais vitais?",
+            "nivel": "Fácil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Avaliar as condições fisiológicas do paciente e identificar possíveis alterações no estado de saúde",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque os sinais vitais fornecem informações importantes sobre o funcionamento do organismo, permitindo a identificação precoce de alterações clínicas."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Determinar exclusivamente o diagnóstico médico do paciente",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque os sinais vitais auxiliam na avaliação clínica, mas não têm como única finalidade definir diagnósticos médicos."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Substituir a realização do exame físico completo do paciente",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque os sinais vitais fazem parte da avaliação do paciente, mas não substituem outras etapas do exame físico."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Serem registrados apenas quando o paciente apresenta dor ou febre",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta, pois os sinais vitais devem ser monitorados conforme a necessidade clínica e rotina estabelecida pela instituição."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "Os sinais vitais são indicadores essenciais do estado fisiológico do paciente, permitindo o acompanhamento da evolução clínica e a identificação de possíveis complicações.",
+            "referencias": [
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem.",
+                "BRUNNER & SUDDARTH. Tratado de Enfermagem Médico-Cirúrgica."
+            ]
+        },
+        {
+            "enunciado": "Durante a realização da higiene de um paciente acamado, o técnico de enfermagem deve seguir princípios de segurança e conforto. Qual é uma conduta correta durante esse procedimento?",
+            "nivel": "Fácil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Manter a privacidade do paciente, respeitando sua dignidade durante todo o procedimento",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque a higiene deve ser realizada preservando a privacidade, conforto e respeito ao paciente."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Expor todo o corpo do paciente para agilizar o procedimento",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta, pois a exposição desnecessária pode causar desconforto e comprometer a dignidade do paciente."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Realizar a higiene sem comunicação prévia para evitar atrasos",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque o paciente deve ser informado sobre os procedimentos realizados, favorecendo sua participação e confiança."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Ignorar a preferência do paciente sobre horários de higiene",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque, quando possível, os cuidados devem considerar as necessidades e preferências do paciente."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "A higiene do paciente envolve não apenas limpeza corporal, mas também cuidado humanizado, conforto e respeito à sua individualidade.",
+            "referencias": [
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem.",
+                "CONSELHO FEDERAL DE ENFERMAGEM (COFEN). Código de Ética dos Profissionais de Enfermagem."
+            ]
+        },
+        {
+            "enunciado": "A prevenção de infecções relacionadas à assistência à saúde depende da adoção de medidas básicas pela equipe de enfermagem. Qual prática é considerada a medida mais importante para prevenir a transmissão de microrganismos?",
+            "nivel": "Médio",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Realizar a higienização adequada das mãos nos momentos indicados",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque a higienização das mãos é a principal medida para reduzir a transmissão de microrganismos no ambiente de saúde."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Utilizar luvas em todos os procedimentos, dispensando a higiene das mãos",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque o uso de luvas não substitui a higienização das mãos."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Administrar antibióticos preventivamente em todos os pacientes internados",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque o uso de antibióticos deve seguir critérios clínicos específicos."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Realizar a limpeza do ambiente somente após a alta hospitalar",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a limpeza e desinfecção devem ocorrer conforme protocolos institucionais."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "A higienização das mãos é uma das ações mais simples e eficazes para prevenir infecções relacionadas à assistência em saúde.",
+            "referencias": [
+                "BRASIL. Agência Nacional de Vigilância Sanitária (ANVISA). Segurança do Paciente em Serviços de Saúde.",
+                "Organização Mundial da Saúde (OMS). Diretrizes sobre Higienização das Mãos."
+            ]
+        },
+        {
+            "enunciado": "Ao realizar a mudança de decúbito de um paciente restrito ao leito, o técnico de enfermagem tem como um dos principais objetivos prevenir quais complicações?",
+            "nivel": "Médio",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Lesões por pressão e desconforto decorrente da permanência prolongada na mesma posição",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque a mudança de posição favorece a circulação, reduz pontos de pressão e promove conforto ao paciente."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Aumentar a temperatura corporal do paciente",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a mudança de decúbito não tem como objetivo controlar diretamente a temperatura corporal."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Eliminar a necessidade de avaliação da pele pela equipe de enfermagem",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a avaliação da integridade da pele continua sendo essencial."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Substituir a necessidade de mobilização ativa ou passiva quando indicada",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a mudança de decúbito é apenas uma das medidas de cuidado ao paciente acamado."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "A mudança de decúbito é uma medida fundamental na prevenção de lesões por pressão, favorecendo o conforto e a segurança do paciente.",
+            "referencias": [
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem.",
+                "BRASIL. Ministério da Saúde. Protocolo de Prevenção de Lesão por Pressão."
+            ]
+        },
+        {
+            "enunciado": "A comunicação entre os membros da equipe multiprofissional é essencial para garantir uma assistência segura ao paciente. Qual atitude do técnico de enfermagem contribui para uma comunicação eficaz?",
+            "nivel": "Difícil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Registrar informações de forma clara, objetiva e comunicar alterações importantes à equipe responsável",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque registros adequados e comunicação eficiente reduzem falhas e aumentam a segurança do paciente."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Comunicar apenas alterações consideradas graves, omitindo pequenas mudanças observadas",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque pequenas alterações podem representar o início de um agravamento clínico."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Realizar anotações somente no final do plantão, independentemente do volume de cuidados prestados",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque os registros devem ser realizados de maneira adequada e dentro da rotina institucional."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Compartilhar informações do paciente com familiares e pessoas externas sem autorização da equipe",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a privacidade e o sigilo das informações do paciente devem ser preservados."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "Uma comunicação clara, registros completos e a transmissão correta das informações são fundamentais para a continuidade e segurança da assistência de enfermagem.",
+            "referencias": [
+                "COFEN. Código de Ética dos Profissionais de Enfermagem.",
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem."
+            ]
+        },
+        {
+            "enunciado": "Durante o plantão em uma unidade de internação, o técnico de enfermagem observa que um paciente apresenta sinais de desconforto e relata aumento da dor após um procedimento. Diante dessa situação, qual deve ser a conduta mais adequada?",
+            "nivel": "Fácil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Avaliar a queixa do paciente, realizar os cuidados dentro de sua competência e comunicar a equipe de enfermagem sobre a alteração",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque o técnico de enfermagem deve observar o paciente, prestar os cuidados permitidos e comunicar alterações no estado clínico à equipe responsável."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Ignorar a queixa do paciente, pois a dor é uma sensação subjetiva e pode desaparecer espontaneamente",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a dor deve sempre ser valorizada e avaliada pela equipe de saúde."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Administrar qualquer medicamento disponível para aliviar a dor sem prescrição ou orientação",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a administração de medicamentos deve seguir prescrição e protocolos institucionais."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Aguardar o próximo plantão para informar a alteração observada",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque mudanças no estado do paciente devem ser comunicadas imediatamente."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "O reconhecimento precoce de alterações clínicas e a comunicação eficiente com a equipe são fundamentais para a segurança do paciente.",
+            "referencias": [
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem.",
+                "COFEN. Código de Ética dos Profissionais de Enfermagem."
+            ]
+        },
+        {
+            "enunciado": "Antes de realizar um procedimento como aferição da pressão arterial ou administração de medicamentos, o profissional de enfermagem deve seguir medidas relacionadas à segurança do paciente. Qual ação é essencial antes de iniciar qualquer cuidado?",
+            "nivel": "Fácil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Confirmar corretamente a identificação do paciente utilizando os meios estabelecidos pela instituição",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque a identificação segura do paciente é uma etapa fundamental para evitar erros na assistência."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Confiar apenas no reconhecimento visual do paciente pela equipe",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a aparência física não garante uma identificação segura."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Solicitar a identificação somente em pacientes recém-internados",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a identificação deve ser confirmada antes dos procedimentos conforme os protocolos de segurança."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Realizar o procedimento primeiro e confirmar os dados do paciente posteriormente",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a identificação deve ocorrer antes da realização do cuidado."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "A correta identificação do paciente é uma das metas internacionais de segurança e reduz o risco de erros assistenciais.",
+            "referencias": [
+                "ANVISA. Programa Nacional de Segurança do Paciente.",
+                "Organização Mundial da Saúde. Segurança do Paciente."
+            ]
+        },
+        {
+            "enunciado": "Durante a organização da unidade do paciente, o técnico de enfermagem deve manter o ambiente adequado para promover conforto, segurança e prevenção de acidentes. Qual prática está de acordo com esse objetivo?",
+            "nivel": "Médio",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Manter o leito organizado, os objetos de uso pessoal acessíveis e o ambiente livre de riscos de quedas",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque a organização do ambiente favorece o conforto, a autonomia e reduz riscos ao paciente."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Deixar grades do leito abaixadas para facilitar a saída do paciente, independentemente da sua condição clínica",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque as medidas de segurança devem ser avaliadas conforme o risco individual do paciente."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Guardar materiais utilizados sobre o leito para facilitar o próximo atendimento",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque materiais devem ser organizados corretamente, mantendo o ambiente limpo e seguro."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Priorizar somente a limpeza do ambiente, sem considerar o conforto e a segurança do paciente",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque o cuidado de enfermagem envolve aspectos físicos, psicológicos e de segurança."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "Um ambiente hospitalar organizado contribui para a recuperação, prevenção de acidentes e bem-estar do paciente.",
+            "referencias": [
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem.",
+                "BRASIL. Ministério da Saúde. Segurança do Paciente."
+            ]
+        },
+        {
+            "enunciado": "Durante a administração de medicamentos, o técnico de enfermagem deve seguir os princípios conhecidos como 'certos da administração de medicamentos'. Qual alternativa representa uma dessas verificações de segurança?",
+            "nivel": "Médio",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Paciente certo, medicamento certo, dose certa, via certa e horário certo",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque os 'certos' da administração de medicamentos auxiliam na prevenção de erros e aumentam a segurança do paciente."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Aplicar o medicamento conforme a experiência profissional, mesmo sem confirmação da prescrição",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque toda administração deve seguir a prescrição e os protocolos estabelecidos."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Administrar medicamentos de pacientes diferentes ao mesmo tempo para otimizar o trabalho",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque essa prática aumenta o risco de trocas e erros de medicação."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Deixar a medicação preparada sem identificação até o momento da administração",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque todo medicamento preparado deve seguir normas de identificação e segurança."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "A administração segura de medicamentos exige atenção, responsabilidade e o cumprimento dos protocolos estabelecidos.",
+            "referencias": [
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem.",
+                "ANVISA. Segurança na Prescrição, Uso e Administração de Medicamentos."
+            ]
+        },
+        {
+            "enunciado": "O registro de enfermagem é uma atividade essencial para garantir a continuidade da assistência. Qual característica deve estar presente em uma anotação de enfermagem adequada?",
+            "nivel": "Difícil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Ser clara, objetiva, completa e conter informações relacionadas ao cuidado realizado e às condições do paciente",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque os registros de enfermagem possuem importância assistencial, ética e legal."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Utilizar expressões subjetivas e opiniões pessoais sobre o comportamento do paciente",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque os registros devem ser baseados em fatos observáveis e informações relevantes."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Realizar anotações somente quando houver intercorrências graves durante o plantão",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque todos os cuidados e observações importantes devem ser registrados."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Deixar registros incompletos para serem finalizados posteriormente por outro profissional",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque cada profissional é responsável pelos registros referentes aos cuidados que executou."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "Os registros de enfermagem garantem a comunicação entre a equipe, a continuidade do cuidado e servem como documento legal da assistência prestada.",
+            "referencias": [
+                "COFEN. Resoluções sobre registros de enfermagem.",
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem."
+            ]
+        },
+        {
+            "enunciado": "Durante a troca de plantão em uma unidade hospitalar, o técnico de enfermagem percebe que um paciente apresentou redução do nível de consciência em relação à avaliação anterior. Considerando os princípios da assistência segura, qual deve ser a conduta mais adequada?",
+            "nivel": "Difícil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Comunicar imediatamente a alteração à equipe de enfermagem responsável e registrar a observação de forma objetiva",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque alterações no estado neurológico podem indicar agravamento do quadro clínico e exigem comunicação rápida e registro adequado."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Aguardar a próxima avaliação programada para verificar se o paciente melhora espontaneamente",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque atrasar a comunicação de uma alteração importante pode comprometer a segurança do paciente."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Administrar medicação para estimular o paciente sem prescrição prévia",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta, pois a administração de medicamentos deve seguir prescrição e protocolos institucionais."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Registrar a alteração somente ao final do plantão para evitar interrupções na rotina",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque alterações significativas devem ser registradas e comunicadas no momento em que são identificadas."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "O reconhecimento precoce de alterações clínicas, associado à comunicação eficiente e ao registro adequado, é essencial para prevenir complicações e garantir a segurança do paciente.",
+            "referencias": [
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem.",
+                "ANVISA. Programa Nacional de Segurança do Paciente."
+            ]
+        },
+        {
+            "enunciado": "Durante a realização de um curativo, o técnico de enfermagem deve adotar medidas para evitar a contaminação do local da lesão. Qual princípio deve ser rigorosamente respeitado durante esse procedimento?",
+            "nivel": "Difícil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Manter a técnica asséptica, evitando contato entre materiais estéreis e superfícies contaminadas",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque a manutenção da técnica asséptica é fundamental para reduzir o risco de infecções."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Utilizar a mesma gaze em diferentes etapas do curativo para reduzir desperdícios",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque aumenta o risco de contaminação cruzada da ferida."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Realizar o curativo sem higienizar as mãos quando houver utilização de luvas",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque o uso de luvas não substitui a higienização das mãos."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Priorizar a rapidez do procedimento mesmo que algumas etapas de segurança sejam reduzidas",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a segurança e a prevenção de infecções são prioridades durante qualquer procedimento."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "A técnica asséptica durante curativos é uma medida essencial na prevenção de infecções relacionadas à assistência à saúde.",
+            "referencias": [
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem.",
+                "ANVISA. Medidas de Prevenção de Infecção Relacionada à Assistência à Saúde."
+            ]
+        },
+        {
+            "enunciado": "Um paciente internado apresenta dificuldade de movimentação e permanece grande parte do tempo no leito. Além da mudança de decúbito, qual medida deve ser observada pela equipe de enfermagem para prevenir lesões por pressão?",
+            "nivel": "Difícil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Avaliar regularmente a integridade da pele, manter a pele limpa e seca e reduzir fatores de pressão",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque a prevenção das lesões por pressão envolve avaliação contínua da pele e cuidados com fatores de risco."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Massagear áreas avermelhadas com maior força para melhorar a circulação local",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque áreas com hiperemia podem indicar dano tecidual inicial e não devem ser submetidas a massagens vigorosas."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Limitar a oferta de líquidos para evitar a umidade da pele",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque hidratação adequada é importante para a manutenção da saúde da pele."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Evitar qualquer movimentação do paciente para não causar desconforto",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a imobilidade prolongada aumenta significativamente o risco de lesões por pressão."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "A prevenção de lesões por pressão envolve uma abordagem multidimensional, incluindo avaliação da pele, controle da umidade, nutrição adequada e redução da pressão sobre áreas de risco.",
+            "referencias": [
+                "BRASIL. Ministério da Saúde. Protocolo de Prevenção de Lesão por Pressão.",
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem."
+            ]
+        },
+        {
+            "enunciado": "A administração de medicamentos exige conhecimento técnico e responsabilidade ética. Ao identificar uma divergência entre a prescrição médica e a medicação disponível, o técnico de enfermagem deve:",
+            "nivel": "Difícil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Suspender o procedimento, comunicar o enfermeiro responsável e aguardar a orientação adequada",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque qualquer divergência deve ser esclarecida antes da administração, evitando eventos adversos."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Administrar o medicamento mais semelhante disponível para não atrasar o tratamento",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque substituições sem autorização podem gerar danos ao paciente."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Alterar a dose prescrita conforme sua experiência profissional",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque alterações na prescrição não são atribuições do técnico de enfermagem."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Solicitar que outro profissional realize a administração sem comunicar a divergência encontrada",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a segurança do paciente depende da comunicação efetiva das inconformidades."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "A administração segura de medicamentos depende da conferência cuidadosa da prescrição e da comunicação de qualquer inconsistência antes da realização do procedimento.",
+            "referencias": [
+                "ANVISA. Segurança na Prescrição, Uso e Administração de Medicamentos.",
+                "COFEN. Código de Ética dos Profissionais de Enfermagem."
+            ]
+        },
+        {
+            "enunciado": "A Sistematização da Assistência de Enfermagem (SAE) organiza o trabalho da equipe e contribui para um cuidado seguro. Dentro desse contexto, a importância dos registros de enfermagem está relacionada principalmente a qual aspecto?",
+            "nivel": "Difícil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Garantir comunicação entre os profissionais, continuidade da assistência e respaldo ético e legal das ações realizadas",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque os registros são instrumentos fundamentais de comunicação e documentação da assistência prestada."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Substituir a comunicação verbal entre os membros da equipe durante as trocas de plantão",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque os registros complementam, mas não substituem totalmente a comunicação entre os profissionais."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Ser utilizados apenas para fins administrativos e controle de produtividade da equipe",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque os registros possuem finalidade assistencial, ética, científica e legal."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Ser realizados somente pelo enfermeiro, não havendo responsabilidade do técnico de enfermagem sobre suas anotações",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque cada profissional de enfermagem é responsável pelos registros referentes aos cuidados que executa."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "Os registros de enfermagem são essenciais para a continuidade do cuidado, avaliação da assistência e proteção legal dos profissionais envolvidos.",
+            "referencias": [
+                "COFEN. Resoluções sobre documentação e registros de enfermagem.",
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem."
+            ]
+        },
+        {
+            "enunciado": "Durante um plantão noturno, um técnico de enfermagem observa que um paciente apresenta dificuldade respiratória, aumento da frequência respiratória e alteração na coloração da pele. De acordo com os princípios da assistência segura, qual deve ser a primeira conduta do profissional?",
+            "nivel": "Difícil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Comunicar imediatamente o enfermeiro responsável, manter o paciente sob observação e realizar os cuidados conforme sua competência",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque alterações respiratórias podem indicar agravamento do quadro clínico e exigem comunicação imediata e monitorização do paciente."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Aguardar alguns minutos para verificar se a dificuldade respiratória desaparece espontaneamente",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta, pois atrasar a comunicação de sinais de agravamento pode comprometer a segurança do paciente."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Administrar oxigênio e medicamentos por decisão própria, sem orientação ou prescrição",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta, pois os cuidados devem respeitar os protocolos institucionais e as competências profissionais."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Registrar a alteração somente após o término do plantão para não interromper a rotina da unidade",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque situações de risco devem ser comunicadas e registradas no momento oportuno."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "O reconhecimento precoce de sinais de deterioração clínica e a comunicação rápida com a equipe são fundamentais para prevenir complicações graves.",
+            "referencias": [
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem.",
+                "ANVISA. Programa Nacional de Segurança do Paciente."
+            ]
+        },
+        {
+            "enunciado": "Ao preparar um paciente para um procedimento invasivo, o técnico de enfermagem deve compreender a importância da técnica asséptica. Qual é o principal objetivo dessa técnica?",
+            "nivel": "Difícil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Reduzir o risco de introdução e disseminação de microrganismos durante a assistência",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque a técnica asséptica busca evitar a contaminação do paciente, dos materiais e do ambiente."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Eliminar completamente todos os microrganismos presentes no ambiente hospitalar",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque não é possível eliminar totalmente os microrganismos do ambiente apenas com a técnica asséptica."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Substituir a necessidade de higienização das mãos durante os procedimentos",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a higienização das mãos continua sendo uma etapa indispensável."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Permitir que materiais limpos sejam utilizados como materiais estéreis em situações de urgência",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque materiais limpos não substituem materiais estéreis quando estes são necessários."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "A técnica asséptica é um conjunto de medidas que tem como objetivo prevenir infecções relacionadas à assistência à saúde.",
+            "referencias": [
+                "ANVISA. Medidas de Prevenção de Infecção Relacionada à Assistência à Saúde.",
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem."
+            ]
+        },
+        {
+            "enunciado": "A passagem de plantão é um momento essencial para a continuidade da assistência de enfermagem. Qual informação deve ser obrigatoriamente compartilhada entre as equipes?",
+            "nivel": "Difícil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Alterações no estado do paciente, cuidados realizados, pendências e intercorrências observadas",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque a troca adequada de informações reduz falhas de comunicação e aumenta a segurança do paciente."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Apenas informações consideradas importantes pelo profissional que está encerrando o plantão",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a passagem de plantão deve seguir critérios objetivos e completos."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Somente os medicamentos administrados durante o turno",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque diversas informações assistenciais devem ser transmitidas."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Comentários pessoais sobre o comportamento do paciente sem relação com sua condição clínica",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque informações subjetivas e sem relevância assistencial não devem compor a passagem de plantão."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "Uma passagem de plantão eficiente garante a continuidade dos cuidados e diminui riscos decorrentes de falhas na comunicação.",
+            "referencias": [
+                "COFEN. Código de Ética dos Profissionais de Enfermagem.",
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem."
+            ]
+        },
+        {
+            "enunciado": "Um paciente hospitalizado apresenta risco elevado de queda devido à idade avançada e dificuldade de locomoção. Qual medida preventiva deve ser adotada pela equipe de enfermagem?",
+            "nivel": "Difícil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Identificar os fatores de risco, orientar o paciente e manter o ambiente organizado e seguro",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque a prevenção de quedas envolve avaliação contínua do risco e adoção de medidas de proteção."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Restringir todos os movimentos do paciente para evitar qualquer possibilidade de queda",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a restrição de mobilidade sem indicação adequada pode causar outros prejuízos ao paciente."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Permitir que o paciente realize suas atividades sem supervisão para estimular sua independência",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque pacientes com alto risco necessitam de medidas de segurança proporcionais à sua condição."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Aplicar medidas de prevenção somente após a ocorrência da primeira queda",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a prevenção deve ocorrer antes do evento adverso."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "A prevenção de quedas é uma das principais estratégias de segurança do paciente e deve considerar as características individuais de cada pessoa.",
+            "referencias": [
+                "BRASIL. Ministério da Saúde. Protocolo de Prevenção de Quedas.",
+                "ANVISA. Programa Nacional de Segurança do Paciente."
+            ]
+        },
+        {
+            "enunciado": "Durante a realização de uma anotação de enfermagem, o técnico deve registrar as informações de maneira adequada. Qual situação representa um registro profissional correto?",
+            "nivel": "Difícil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Paciente refere dor intensa em região abdominal, apresenta expressão facial de desconforto e foi comunicado ao enfermeiro responsável",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque descreve dados observáveis, a queixa do paciente e a conduta realizada pelo profissional."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Paciente está exagerando a dor e demonstra estar apenas querendo chamar atenção",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque expressa julgamento pessoal e não apresenta uma observação técnica."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Paciente continua igual, sem necessidade de maiores detalhes no registro",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque os registros devem ser claros, completos e objetivos."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Deixar de registrar a informação porque o enfermeiro já foi avisado verbalmente",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a comunicação verbal não substitui o registro formal no prontuário."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "As anotações de enfermagem possuem valor assistencial, ético e legal, devendo ser realizadas de forma clara, objetiva e sem julgamentos pessoais.",
+            "referencias": [
+                "COFEN. Resoluções sobre documentação de enfermagem.",
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem."
+            ]
+        },
+        {
+            "enunciado": "Um paciente internado para uma cirurgia abdominal de grande porte encontra-se no período pré-operatório imediato. Durante a preparação, o técnico de enfermagem deve seguir cuidados fundamentais para garantir a segurança do paciente. Qual das ações abaixo está corretamente relacionada à assistência pré-operatória?",
+            "nivel": "Difícil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Confirmar a identificação do paciente, verificar o cumprimento das orientações pré-operatórias e comunicar qualquer alteração à equipe responsável",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque a segurança cirúrgica depende da correta identificação do paciente, confirmação dos preparos necessários e comunicação de qualquer intercorrência."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Permitir que o paciente mantenha objetos pessoais e adornos durante o procedimento para evitar desconforto emocional",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque adornos e determinados objetos pessoais podem representar riscos durante o procedimento cirúrgico."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Administrar qualquer medicamento solicitado pelo paciente antes da cirurgia sem confirmar a prescrição",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque todo medicamento deve ser administrado conforme prescrição e protocolos institucionais."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Encaminhar o paciente ao centro cirúrgico sem realizar conferências para evitar atrasos na programação cirúrgica",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque as etapas de conferência são essenciais para prevenir eventos adversos."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "O preparo pré-operatório adequado reduz riscos e contribui para uma cirurgia segura, sendo responsabilidade da equipe de enfermagem seguir os protocolos estabelecidos.",
+            "referencias": [
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem.",
+                "OMS. Cirurgias Seguras Salvam Vidas."
+            ]
+        },
+        {
+            "enunciado": "Após retornar da sala cirúrgica, o paciente encontra-se no período pós-operatório imediato. Durante os primeiros cuidados, qual avaliação deve receber maior atenção da equipe de enfermagem?",
+            "nivel": "Difícil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Avaliar sinais vitais, nível de consciência, padrão respiratório e possíveis sinais de complicações",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque as primeiras horas após uma cirurgia apresentam maior risco de alterações respiratórias, cardiovasculares e neurológicas."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Priorizar apenas a troca de roupas e organização do leito, deixando as avaliações para momentos posteriores",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a avaliação clínica deve ser prioridade no pós-operatório imediato."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Permitir que o paciente caminhe imediatamente, independentemente da orientação médica e de sua condição clínica",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a mobilização deve considerar o tipo de cirurgia, condições clínicas e orientações da equipe."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Oferecer alimentação sólida logo após o retorno da cirurgia para recuperar a energia do paciente",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a liberação da dieta depende da recuperação do paciente e da prescrição médica."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "A monitorização cuidadosa no pós-operatório imediato permite identificar precocemente complicações e promover uma recuperação mais segura.",
+            "referencias": [
+                "BRUNNER & SUDDARTH. Tratado de Enfermagem Médico-Cirúrgica.",
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem."
+            ]
+        },
+        {
+            "enunciado": "Durante a assistência a um paciente no pós-operatório de uma cirurgia ortopédica, o técnico de enfermagem observa sangramento excessivo no curativo. Qual deve ser sua conduta?",
+            "nivel": "Difícil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Comunicar imediatamente o enfermeiro responsável, monitorar o paciente e seguir os protocolos da instituição",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque o sangramento excessivo pode indicar uma complicação pós-operatória que necessita de avaliação rápida."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Remover totalmente o curativo sem orientação para observar a incisão cirúrgica",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a manipulação inadequada da ferida pode aumentar o risco de contaminação e complicações."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Aguardar o horário da próxima troca de curativo para informar a alteração observada",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque alterações importantes devem ser comunicadas imediatamente."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Aplicar medicamentos ou substâncias no local para controlar o sangramento sem prescrição",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque qualquer intervenção deve seguir orientação e protocolo adequado."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "A identificação precoce de hemorragias e outras complicações no pós-operatório é essencial para a segurança e recuperação do paciente.",
+            "referencias": [
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem.",
+                "BRUNNER & SUDDARTH. Tratado de Enfermagem Médico-Cirúrgica."
+            ]
+        },
+        {
+            "enunciado": "A prevenção de complicações respiratórias em pacientes cirúrgicos é uma das responsabilidades da equipe de enfermagem. Qual medida auxilia diretamente na prevenção de atelectasia e acúmulo de secreções no pós-operatório?",
+            "nivel": "Difícil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Estimular exercícios respiratórios, tosse orientada e mobilização conforme a condição clínica do paciente",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque essas medidas favorecem a expansão pulmonar e reduzem o risco de complicações respiratórias."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Manter o paciente em repouso absoluto por tempo indeterminado para evitar desconforto",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a imobilidade prolongada pode aumentar o risco de complicações respiratórias e circulatórias."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Restringir a ingestão de líquidos sem orientação para reduzir a produção de secreções",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a hidratação deve seguir a prescrição e é importante para o equilíbrio do organismo."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Evitar que o paciente realize qualquer movimento nos primeiros dias após a cirurgia",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a mobilização precoce, quando permitida, contribui para a recuperação."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "A assistência de enfermagem no pós-operatório deve promover a recuperação da função pulmonar e prevenir complicações decorrentes da anestesia e da imobilidade.",
+            "referencias": [
+                "BRUNNER & SUDDARTH. Tratado de Enfermagem Médico-Cirúrgica.",
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem."
+            ]
+        },
+        {
+            "enunciado": "Um paciente será encaminhado ao centro cirúrgico e apresenta uma pulseira de identificação com informações divergentes do prontuário. Segundo os princípios da segurança do paciente, qual deve ser a atitude correta do técnico de enfermagem?",
+            "nivel": "Difícil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Interromper o encaminhamento, comunicar imediatamente a divergência e garantir a correção da identificação antes da cirurgia",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque a identificação segura do paciente é uma etapa essencial para prevenir erros relacionados ao procedimento cirúrgico."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Manter o encaminhamento, pois a confirmação poderá ser feita na sala cirúrgica",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a divergência deve ser solucionada antes do procedimento."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Retirar a pulseira de identificação e encaminhar o paciente apenas com os dados do prontuário",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a pulseira é um método essencial de identificação e não deve ser retirada sem procedimento adequado."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Solicitar ao próprio paciente que escolha qual informação está correta sem realizar conferência institucional",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a identificação deve seguir protocolos oficiais de segurança."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "A identificação correta do paciente é uma das principais metas de segurança e deve ser conferida antes de qualquer procedimento cirúrgico.",
+            "referencias": [
+                "OMS. Cirurgias Seguras Salvam Vidas.",
+                "ANVISA. Programa Nacional de Segurança do Paciente."
+            ]
+        },
+        {
+            "enunciado": "Um paciente internado em uma Unidade de Terapia Intensiva (UTI) apresenta uma queda súbita da saturação de oxigênio no monitor multiparamétrico. Considerando os cuidados de enfermagem em terapia intensiva, qual deve ser a primeira conduta do técnico de enfermagem?",
+            "nivel": "Difícil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Avaliar imediatamente o paciente, verificar possíveis causas aparentes da alteração e comunicar prontamente o enfermeiro responsável",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque alterações nos parâmetros vitais exigem avaliação clínica imediata, confirmação do achado e comunicação rápida à equipe."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Desligar o alarme do monitor, pois equipamentos podem apresentar falhas frequentes",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque alarmes não devem ser ignorados sem uma avaliação adequada da condição do paciente e do equipamento."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Aguardar alguns minutos para verificar se a saturação retorna ao normal espontaneamente",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a demora na identificação de alterações respiratórias pode comprometer a segurança do paciente."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Realizar alterações na programação do monitor sem orientação ou protocolo institucional",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque ajustes de equipamentos devem seguir protocolos e competências profissionais."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "Na UTI, a rápida identificação e comunicação de alterações clínicas são essenciais para prevenir deterioração do quadro do paciente.",
+            "referencias": [
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem.",
+                "BRUNNER & SUDDARTH. Tratado de Enfermagem Médico-Cirúrgica."
+            ]
+        },
+        {
+            "enunciado": "Pacientes internados em UTI frequentemente apresentam maior risco de infecções relacionadas à assistência à saúde devido ao uso de dispositivos invasivos. Qual medida é considerada fundamental para reduzir esse risco?",
+            "nivel": "Difícil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Realizar a higienização correta das mãos antes e após o contato com o paciente ou dispositivos",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque a higienização das mãos é a medida mais eficaz para prevenir a transmissão de microrganismos."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Utilizar luvas durante todo o plantão sem necessidade de troca",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque o uso prolongado da mesma luva favorece a contaminação cruzada."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Evitar manipular dispositivos invasivos, mesmo quando houver necessidade de cuidados prescritos",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque os cuidados necessários devem ser realizados utilizando técnica adequada."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Administrar antibióticos preventivamente em todos os pacientes internados na UTI",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque o uso de antibióticos depende de avaliação clínica e prescrição."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "A prevenção de infecções na UTI depende da adesão rigorosa às medidas de controle de infecção, especialmente a higienização das mãos.",
+            "referencias": [
+                "ANVISA. Medidas de Prevenção de Infecção Relacionada à Assistência à Saúde.",
+                "OMS. Diretrizes sobre Higienização das Mãos em Serviços de Saúde."
+            ]
+        },
+        {
+            "enunciado": "Um paciente em ventilação mecânica necessita de cuidados contínuos para evitar complicações associadas ao uso do ventilador. Qual ação de enfermagem auxilia na prevenção da pneumonia associada à ventilação mecânica (PAV)?",
+            "nivel": "Difícil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Realizar a higiene oral conforme protocolos institucionais e manter os cuidados indicados para prevenção da PAV",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque a higiene oral e outras medidas do bundle de prevenção reduzem o risco de pneumonia associada à ventilação mecânica."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Desconectar frequentemente o circuito do ventilador para realizar limpezas preventivas",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque desconexões desnecessárias aumentam o risco de contaminação e instabilidade do paciente."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Manter o paciente sempre em posição totalmente horizontal para proporcionar conforto",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque o posicionamento adequado é uma estratégia importante na prevenção da PAV."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Suspender os cuidados com a cavidade oral devido à presença do tubo orotraqueal",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque pacientes intubados necessitam de cuidados orais ainda mais rigorosos."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "A prevenção da pneumonia associada à ventilação mecânica envolve um conjunto de cuidados sistematizados realizados pela equipe multiprofissional.",
+            "referencias": [
+                "ANVISA. Medidas de Prevenção de Infecção Relacionada à Assistência à Saúde.",
+                "BRUNNER & SUDDARTH. Tratado de Enfermagem Médico-Cirúrgica."
+            ]
+        },
+        {
+            "enunciado": "O paciente crítico internado na UTI frequentemente utiliza diversos dispositivos como cateteres, sondas e acessos venosos. Qual é a importância da observação e registro contínuo desses dispositivos pela equipe de enfermagem?",
+            "nivel": "Difícil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Identificar precocemente sinais de complicações, garantir a segurança do paciente e contribuir para a continuidade da assistência",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque o acompanhamento dos dispositivos permite reconhecer alterações como infecções, obstruções e deslocamentos."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Realizar registros somente quando houver uma complicação evidente",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque os registros devem ser contínuos e sistemáticos."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Remover dispositivos invasivos sempre que o paciente demonstrar desconforto",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a retirada de dispositivos deve ocorrer conforme avaliação e indicação da equipe responsável."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Priorizar apenas equipamentos de maior complexidade, sem necessidade de avaliar sondas e cateteres simples",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque todos os dispositivos invasivos requerem monitoramento adequado."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "A vigilância constante dos dispositivos é essencial na UTI, pois pacientes críticos possuem maior risco de complicações relacionadas à assistência.",
+            "referencias": [
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem.",
+                "ANVISA. Segurança do Paciente em Serviços de Saúde."
+            ]
+        },
+        {
+            "enunciado": "Durante o cuidado a um paciente sedado e restrito ao leito na UTI, o técnico de enfermagem deve realizar medidas para preservar a integridade da pele e evitar complicações. Qual cuidado é mais adequado?",
+            "nivel": "Difícil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Realizar mudança de decúbito conforme protocolo, avaliar a pele regularmente e utilizar medidas de alívio de pressão quando indicadas",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque pacientes críticos possuem alto risco de desenvolver lesões por pressão devido à imobilidade e alterações clínicas."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Manter o paciente na mesma posição para evitar desconexões de dispositivos e equipamentos",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a permanência prolongada na mesma posição aumenta significativamente o risco de lesões por pressão."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Realizar massagens vigorosas em áreas com vermelhidão persistente para melhorar a circulação local",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque pode causar agravamento do dano tecidual já instalado."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Realizar a avaliação da pele apenas durante o banho, não sendo necessária em outros momentos do plantão",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a avaliação da pele deve ser contínua, especialmente em pacientes críticos."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "A prevenção de lesões por pressão na UTI exige avaliação frequente, mobilização segura e cuidados individualizados conforme o risco do paciente.",
+            "referencias": [
+                "BRASIL. Ministério da Saúde. Protocolo de Prevenção de Lesão por Pressão.",
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem."
+            ]
+        },
+        {
+            "enunciado": "Um paciente internado na Unidade de Terapia Intensiva (UTI) necessita de monitorização contínua devido à gravidade de seu quadro clínico. Qual é o principal objetivo da monitorização dos sinais vitais nesse setor?",
+            "nivel": "Fácil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Identificar precocemente alterações no estado clínico do paciente e permitir intervenções rápidas",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque a monitorização contínua permite detectar mudanças no quadro do paciente, aumentando a segurança da assistência."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Substituir completamente a avaliação física realizada pela equipe de enfermagem",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque os equipamentos auxiliam a assistência, mas não substituem a avaliação clínica do paciente."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Evitar que o profissional de enfermagem tenha contato frequente com o paciente",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque o cuidado humanizado e a observação direta continuam sendo essenciais."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Registrar automaticamente todas as condutas de enfermagem realizadas no plantão",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque os registros de enfermagem devem ser realizados pelo profissional responsável."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "A monitorização na UTI auxilia na identificação rápida de alterações clínicas, permitindo uma assistência mais segura ao paciente crítico.",
+            "referencias": [
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem.",
+                "BRUNNER & SUDDARTH. Tratado de Enfermagem Médico-Cirúrgica."
+            ]
+        },
+        {
+            "enunciado": "Durante o cuidado com um paciente internado na UTI, o técnico de enfermagem deve realizar a higienização das mãos em diversos momentos da assistência. Qual é a principal finalidade dessa prática?",
+            "nivel": "Fácil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Prevenir a transmissão de microrganismos e reduzir o risco de infecções relacionadas à assistência",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque a higienização das mãos é a medida mais eficaz para prevenir infecções no ambiente de saúde."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Substituir o uso de equipamentos de proteção individual em todos os procedimentos",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a higienização das mãos complementa, mas não substitui o uso dos EPIs quando indicados."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Evitar a necessidade de limpeza dos equipamentos utilizados no paciente",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a limpeza e desinfecção dos equipamentos continuam sendo necessárias."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Permitir o contato com qualquer paciente sem necessidade de outras medidas de precaução",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque outras medidas de prevenção podem ser necessárias conforme a condição do paciente."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "A higienização correta das mãos é uma medida simples, porém fundamental, para a segurança do paciente na UTI.",
+            "referencias": [
+                "OMS. Diretrizes sobre Higienização das Mãos em Serviços de Saúde.",
+                "ANVISA. Medidas de Prevenção de Infecção Relacionada à Assistência à Saúde."
+            ]
+        },
+        {
+            "enunciado": "Pacientes internados na UTI podem permanecer longos períodos no leito, aumentando o risco de lesões por pressão. Qual cuidado de enfermagem auxilia na prevenção dessa complicação?",
+            "nivel": "Fácil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Realizar mudanças de posição conforme a necessidade e protocolos estabelecidos",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque a mudança de decúbito reduz a pressão contínua sobre determinadas regiões do corpo."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Manter o paciente na mesma posição para evitar desconforto",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a permanência prolongada na mesma posição aumenta o risco de lesões por pressão."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Massagear áreas avermelhadas da pele com força para melhorar a circulação",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque pode causar agravamento da lesão tecidual."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Realizar a avaliação da pele somente na admissão do paciente",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a avaliação da pele deve ser contínua durante toda a internação."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "A prevenção de lesões por pressão exige cuidados contínuos, especialmente em pacientes críticos com mobilidade reduzida.",
+            "referencias": [
+                "BRASIL. Ministério da Saúde. Protocolo de Prevenção de Lesão por Pressão.",
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem."
+            ]
+        },
+        {
+            "enunciado": "Na UTI, diversos equipamentos auxiliam na assistência ao paciente crítico. Qual equipamento é utilizado principalmente para acompanhar parâmetros como frequência cardíaca, pressão arterial e saturação de oxigênio?",
+            "nivel": "Fácil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Monitor multiparamétrico",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque o monitor multiparamétrico permite o acompanhamento contínuo de diversos sinais vitais."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Bomba de infusão",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a bomba de infusão controla a administração de soluções e medicamentos, mas não monitora sinais vitais."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Desfibrilador",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque o desfibrilador é utilizado em situações específicas de alterações graves do ritmo cardíaco."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Aspirador de secreções",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque o aspirador é utilizado para remoção de secreções das vias aéreas."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "O monitor multiparamétrico é um equipamento fundamental na UTI, permitindo o acompanhamento contínuo das condições do paciente.",
+            "referencias": [
+                "BRUNNER & SUDDARTH. Tratado de Enfermagem Médico-Cirúrgica.",
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem."
+            ]
+        },
+        {
+            "enunciado": "O ambiente da Unidade de Terapia Intensiva envolve diversos equipamentos e procedimentos complexos. Apesar disso, um dos cuidados mais importantes da equipe de enfermagem continua sendo a assistência humanizada. Qual atitude demonstra esse cuidado?",
+            "nivel": "Fácil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Conversar com o paciente, explicar os procedimentos e respeitar sua dignidade mesmo quando ele apresenta limitações de comunicação",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque o paciente crítico deve ser tratado de forma humanizada, considerando seus aspectos físicos e emocionais."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Realizar os procedimentos sem explicações, pois os equipamentos são mais importantes que a comunicação",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a comunicação e o respeito ao paciente são parte essencial do cuidado de enfermagem."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Priorizar apenas os parâmetros exibidos nos monitores, sem observar as necessidades do paciente",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a assistência deve considerar o paciente de forma integral."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Evitar qualquer interação com familiares para manter a rotina da unidade",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a comunicação com familiares, dentro das normas da instituição, também faz parte da assistência humanizada."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "Mesmo em um ambiente altamente tecnológico como a UTI, a humanização é um princípio essencial da assistência de enfermagem.",
+            "referencias": [
+                "BRASIL. Ministério da Saúde. Política Nacional de Humanização.",
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem."
+            ]
+        },
+        {
+            "enunciado": "Um paciente chega ao pronto atendimento com dor intensa no peito, sudorese e dificuldade para respirar. O técnico de enfermagem deve reconhecer que esses sinais podem indicar uma situação de urgência. Qual deve ser sua conduta inicial?",
+            "nivel": "Difícil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Comunicar imediatamente a equipe responsável, acolher o paciente e encaminhá-lo conforme a prioridade estabelecida pelo serviço",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque sinais como dor torácica e dificuldade respiratória podem representar risco à vida e necessitam de atendimento prioritário."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Solicitar que o paciente aguarde na fila de atendimento, respeitando apenas a ordem de chegada",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque os serviços de pronto atendimento utilizam critérios de gravidade e risco, não apenas a ordem de chegada."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Administrar medicação para dor antes da avaliação da equipe responsável",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta, pois a administração de medicamentos deve seguir prescrição ou protocolos estabelecidos."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Orientar o paciente a procurar uma unidade básica de saúde em outro momento",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta devido ao potencial risco de agravamento do quadro clínico."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "No pronto atendimento, o reconhecimento precoce dos sinais de gravidade é fundamental para garantir uma assistência rápida e segura ao paciente.",
+            "referencias": [
+                "BRASIL. Ministério da Saúde. Acolhimento com Classificação de Risco nos Serviços de Urgência.",
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem."
+            ]
+        },
+        {
+            "enunciado": "O Protocolo de Manchester é utilizado em diversos serviços de pronto atendimento. Qual é o principal objetivo desse sistema de classificação de risco?",
+            "nivel": "Fácil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Priorizar o atendimento de acordo com a gravidade da condição clínica do paciente",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque o Protocolo de Manchester organiza o fluxo de atendimento conforme o risco e não pela ordem de chegada."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Definir o diagnóstico médico antes da consulta",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a classificação de risco não substitui a avaliação médica e o diagnóstico."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Determinar quais pacientes serão encaminhados diretamente para internação",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a necessidade de internação depende da avaliação clínica e conduta médica."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Garantir que todos os pacientes sejam atendidos no mesmo tempo de espera",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque os tempos de espera variam conforme a classificação de risco."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "A classificação de risco permite que pacientes em condições mais graves recebam atendimento prioritário, aumentando a segurança no pronto atendimento.",
+            "referencias": [
+                "Grupo Brasileiro de Classificação de Risco. Sistema Manchester de Classificação de Risco.",
+                "BRASIL. Ministério da Saúde. Política Nacional de Atenção às Urgências."
+            ]
+        },
+        {
+            "enunciado": "Durante o atendimento a um paciente com sangramento externo, o técnico de enfermagem deve realizar medidas iniciais para auxiliar no controle da hemorragia. Qual conduta está adequada dentro de sua competência profissional?",
+            "nivel": "Médio",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Realizar compressão direta no local do sangramento utilizando material adequado e comunicar a equipe responsável",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque a compressão direta é uma medida inicial eficaz para o controle de muitos tipos de sangramento externo."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Remover objetos encravados no ferimento para facilitar a limpeza",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a retirada de objetos encravados pode aumentar o sangramento e agravar a lesão."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Lavar intensamente feridas profundas antes de controlar o sangramento",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque o controle da hemorragia deve ser prioridade inicial."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Aguardar a avaliação médica sem realizar qualquer cuidado inicial",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque medidas iniciais de segurança e contenção do sangramento podem ser necessárias."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "A rápida identificação e controle inicial das hemorragias contribuem para evitar agravamento do estado do paciente.",
+            "referencias": [
+                "BRASIL. Ministério da Saúde. Protocolos de Atendimento às Urgências.",
+                "BRUNNER & SUDDARTH. Tratado de Enfermagem Médico-Cirúrgica."
+            ]
+        },
+        {
+            "enunciado": "Um paciente chega ao pronto atendimento apresentando febre alta, confusão mental e queda da pressão arterial. Esses sinais podem indicar um quadro grave que exige atenção imediata. Qual deve ser a atitude do técnico de enfermagem?",
+            "nivel": "Difícil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Reconhecer os sinais de gravidade, monitorar o paciente conforme orientação e comunicar imediatamente a equipe responsável",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque alterações neurológicas e hemodinâmicas podem representar uma situação de emergência, como um quadro séptico."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Orientar o paciente a aguardar, pois a febre é um sintoma comum e geralmente sem gravidade",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a associação de febre com hipotensão e alteração do nível de consciência indica possível deterioração clínica."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Administrar antitérmico por conta própria e reavaliar o paciente após algumas horas",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a conduta medicamentosa exige prescrição ou protocolo institucional."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Priorizar apenas o conforto do paciente, sem necessidade de monitorização",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque o quadro exige avaliação e monitorização imediata."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "No pronto atendimento, sinais de instabilidade clínica devem ser reconhecidos rapidamente para que a equipe possa iniciar as intervenções necessárias.",
+            "referencias": [
+                "BRASIL. Ministério da Saúde. Protocolo de Manejo da Sepse.",
+                "POTTER, P. A.; PERRY, A. G. Fundamentos de Enfermagem."
+            ]
+        },
+        {
+            "enunciado": "Durante a assistência em um pronto atendimento, um paciente vítima de trauma chega imobilizado em uma prancha rígida. Qual cuidado da equipe de enfermagem deve ser observado durante o atendimento inicial?",
+            "nivel": "Difícil",
+            "alternativas": [
+                {
+                    "letra": "A",
+                    "texto": "Manter a imobilização adequada até que a avaliação e a conduta da equipe responsável permitam sua retirada",
+                    "correta": true,
+                    "comentario": "Essa alternativa está correta porque a movimentação inadequada de um paciente traumatizado pode agravar possíveis lesões, principalmente na coluna vertebral."
+                },
+                {
+                    "letra": "B",
+                    "texto": "Retirar imediatamente a imobilização para aumentar o conforto do paciente",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a retirada sem avaliação adequada pode representar risco de agravamento das lesões."
+                },
+                {
+                    "letra": "C",
+                    "texto": "Solicitar que o paciente se sente e caminhe para avaliar sua capacidade motora",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a movimentação sem avaliação pode causar danos adicionais."
+                },
+                {
+                    "letra": "D",
+                    "texto": "Remover os dispositivos de imobilização para facilitar o exame físico inicial",
+                    "correta": false,
+                    "comentario": "Essa alternativa está incorreta porque a segurança do paciente deve ser preservada até a avaliação adequada."
+                }
+            ],
+            "gabarito": "A",
+            "comentario_resposta_certa": "O atendimento ao paciente traumatizado deve priorizar a segurança, evitando movimentos que possam agravar lesões ainda não identificadas.",
+            "referencias": [
+                "ATLS. Advanced Trauma Life Support.",
+                "BRUNNER & SUDDARTH. Tratado de Enfermagem Médico-Cirúrgica."
+            ]
+        }
+    ]
+}
